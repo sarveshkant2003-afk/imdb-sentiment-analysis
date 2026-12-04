@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,cv_f1,best_params,train_seconds
+TF-IDF + Linear SVM,0.9258,0.9183,0.9353,0.9267,0.9132,{'clf__C': 0.5},36.9000
+TF-IDF + Logistic Regression,0.9236,0.9167,0.9325,0.9245,0.9124,{'clf__C': 10},58.3000
+TF-IDF + Naive Bayes,0.8994,0.8961,0.9044,0.9002,0.8901,{'clf__alpha': 0.1},55.9000
+BoW + Naive Bayes,0.8491,0.8712,0.8208,0.8452,0.8376,{'clf__alpha': 0.5},15.8000

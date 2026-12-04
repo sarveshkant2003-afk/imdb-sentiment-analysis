@@ -1,0 +1,20 @@
+Test reviews: 9,917 | accuracy 92.58% | errors 736
+
+Least-confident 10% of reviews contain 48% of all errors
+Accuracy on the other 90% (auto-labelled): 95.73%
+Accuracy inside the least-confident bucket: 64.21%
+
+Accuracy by confidence decile (D1 = least confident):
+decile
+D1      64.2%
+D2      82.2%
+D3      91.3%
+D4      94.7%
+D5      96.9%
+D6      98.8%
+D7      98.9%
+D8      99.5%
+D9      99.4%
+D10    100.0%
+
+Saved the 30 most confident mistakes -> results/confident_mistakes.csv

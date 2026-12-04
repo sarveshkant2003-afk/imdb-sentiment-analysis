@@ -1,0 +1,15 @@
+Train: 39,665  |  Test: 9,917
+
+BoW + Naive Bayes              CV F1 0.8376 | test acc 0.8491 | test F1 0.8452 | {'clf__alpha': 0.5}
+TF-IDF + Naive Bayes           CV F1 0.8901 | test acc 0.8994 | test F1 0.9002 | {'clf__alpha': 0.1}
+TF-IDF + Logistic Regression   CV F1 0.9124 | test acc 0.9236 | test F1 0.9245 | {'clf__C': 10}
+TF-IDF + Linear SVM            CV F1 0.9132 | test acc 0.9258 | test F1 0.9267 | {'clf__C': 0.5}
+
+Best model: TF-IDF + Linear SVM
+
+                              accuracy  precision  recall      f1   cv_f1  train_seconds
+model                                                                                   
+TF-IDF + Linear SVM             0.9258     0.9183  0.9353  0.9267  0.9132           36.9
+TF-IDF + Logistic Regression    0.9236     0.9167  0.9325  0.9245  0.9124           58.3
+TF-IDF + Naive Bayes            0.8994     0.8961  0.9044  0.9002  0.8901           55.9
+BoW + Naive Bayes               0.8491     0.8712  0.8208  0.8452  0.8376           15.8

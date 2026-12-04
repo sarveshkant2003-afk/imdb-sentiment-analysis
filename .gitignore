@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/*
+!data/.gitkeep
+models/*.pkl
